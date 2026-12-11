@@ -4,3 +4,4 @@ __pycache__/
 data/flowers-102/
 data/raw/
 results/*.log
+lab*-otchet.txt
