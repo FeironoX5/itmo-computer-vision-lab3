@@ -1,0 +1,65 @@
+file,true,predicted,confidence
+rose/01.jpg,rose,rose,0.8239
+rose/02.jpg,rose,hibiscus,0.3428
+rose/03.jpg,rose,rose,0.8986
+rose/04.jpg,rose,lotus,0.3376
+rose/05.jpg,rose,lotus,0.3181
+rose/06.jpg,rose,foxglove,0.2526
+rose/07.jpg,rose,lotus,0.2171
+rose/08.jpg,rose,azalea,0.2000
+lotus/01.jpg,lotus,lotus,0.6309
+lotus/02.jpg,lotus,lotus,0.8264
+lotus/03.jpg,lotus,lotus,0.7613
+lotus/04.jpg,lotus,lotus,0.6650
+lotus/05.jpg,lotus,lotus,0.7141
+lotus/06.jpg,lotus,lotus,0.7364
+lotus/07.jpg,lotus,lotus,0.6682
+lotus/08.jpg,lotus,lotus,0.6639
+hibiscus/01.jpg,hibiscus,hibiscus,0.4324
+hibiscus/02.jpg,hibiscus,hibiscus,0.3531
+hibiscus/03.jpg,hibiscus,hibiscus,0.7868
+hibiscus/04.jpg,hibiscus,common dandelion,0.3835
+hibiscus/05.jpg,hibiscus,foxglove,0.3097
+hibiscus/06.jpg,hibiscus,hibiscus,0.9200
+hibiscus/07.jpg,hibiscus,hibiscus,0.8564
+hibiscus/08.jpg,hibiscus,common dandelion,0.2233
+passion-flower/01.jpg,passion flower,lotus,0.2884
+passion-flower/02.jpg,passion flower,passion flower,0.7461
+passion-flower/03.jpg,passion flower,passion flower,0.8288
+passion-flower/04.jpg,passion flower,common dandelion,0.3151
+passion-flower/05.jpg,passion flower,passion flower,0.4681
+passion-flower/06.jpg,passion flower,passion flower,0.9463
+passion-flower/07.jpg,passion flower,passion flower,0.7416
+passion-flower/08.jpg,passion flower,foxglove,0.5442
+foxglove/01.jpg,foxglove,foxglove,0.8297
+foxglove/02.jpg,foxglove,foxglove,0.5441
+foxglove/03.jpg,foxglove,foxglove,0.9091
+foxglove/04.jpg,foxglove,foxglove,0.9502
+foxglove/05.jpg,foxglove,foxglove,0.9460
+foxglove/06.jpg,foxglove,foxglove,0.7766
+foxglove/07.jpg,foxglove,foxglove,0.8496
+foxglove/08.jpg,foxglove,foxglove,0.5866
+common-dandelion/01.jpg,common dandelion,common dandelion,0.7340
+common-dandelion/02.jpg,common dandelion,rose,0.5922
+common-dandelion/03.jpg,common dandelion,common dandelion,0.3476
+common-dandelion/04.jpg,common dandelion,common dandelion,0.8841
+common-dandelion/05.jpg,common dandelion,common dandelion,0.9221
+common-dandelion/06.jpg,common dandelion,common dandelion,0.6931
+common-dandelion/07.jpg,common dandelion,common dandelion,0.8382
+common-dandelion/08.jpg,common dandelion,common dandelion,0.9137
+azalea/01.jpg,azalea,common dandelion,0.5815
+azalea/02.jpg,azalea,azalea,0.4143
+azalea/03.jpg,azalea,azalea,0.8151
+azalea/04.jpg,azalea,azalea,0.6751
+azalea/05.jpg,azalea,azalea,0.4954
+azalea/06.jpg,azalea,common dandelion,0.2499
+azalea/07.jpg,azalea,azalea,0.6946
+azalea/08.jpg,azalea,azalea,0.4419
+petunia/01.jpg,petunia,azalea,0.2528
+petunia/02.jpg,petunia,petunia,0.3056
+petunia/03.jpg,petunia,hibiscus,0.6356
+petunia/04.jpg,petunia,hibiscus,0.5851
+petunia/05.jpg,petunia,petunia,0.3448
+petunia/06.jpg,petunia,hibiscus,0.3859
+petunia/07.jpg,petunia,hibiscus,0.8856
+petunia/08.jpg,petunia,petunia,0.5839

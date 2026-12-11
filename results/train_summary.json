@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "folds": 5,
+  "samples": 160,
+  "class_names": [
+    "rose",
+    "lotus",
+    "hibiscus",
+    "passion flower",
+    "foxglove",
+    "common dandelion",
+    "azalea",
+    "petunia"
+  ],
+  "fold_results": [
+    {
+      "val_acc": 0.96875,
+      "val_f1": 0.9682539682539683,
+      "epoch": 9
+    },
+    {
+      "val_acc": 0.90625,
+      "val_f1": 0.8909090909090909,
+      "epoch": 4
+    },
+    {
+      "val_acc": 1.0,
+      "val_f1": 1.0,
+      "epoch": 3
+    },
+    {
+      "val_acc": 0.96875,
+      "val_f1": 0.9682539682539683,
+      "epoch": 6
+    },
+    {
+      "val_acc": 0.90625,
+      "val_f1": 0.8988095238095237,
+      "epoch": 10
+    }
+  ],
+  "val_accuracy_mean": 0.95,
+  "val_accuracy_std": 0.037500000000000006,
+  "val_f1_mean": 0.9452453102453102,
+  "val_f1_std": 0.04281490331768789,
+  "final_epochs": 8
+}

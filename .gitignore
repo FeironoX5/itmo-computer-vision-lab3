@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/flowers-102/
+data/raw/
+results/*.log
